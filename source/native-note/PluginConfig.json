@@ -1,0 +1,14 @@
+{
+  "name":"Screentone",
+  "desc":"Manga screentones with waves, eight-way and round fades in Note. By Doan Tran Anh Tuan",
+  "author":"Doan Tran Anh Tuan",
+  "pluginID":"tn24native2026c1",
+  "pluginKey":"ScreentoneC",
+  "versionName":"1.8.2",
+  "versionCode":"37",
+  "jsMainPath":"index",
+  "iconPath":"/tone-icon.png",
+  "uses-permissions":["plugin.permission.FILE:READ","plugin.permission.FILE:WRITE"],
+  "nativeCodePackage":"/app.npk",
+  "reactPackages":["net.screentone.selection.TonePackage"]
+}

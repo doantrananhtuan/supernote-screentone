@@ -1,0 +1,23 @@
+{
+  "name": "supernote-screentone",
+  "private": true,
+  "version": "1.8.2",
+  "license": "GPL-3.0-only",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node --test native-note/native.test.cjs native-note/sdk.test.cjs native-note/java.test.cjs"
+  },
+  "dependencies": {
+    "react": "19.0.0",
+    "react-native": "0.79.2",
+    "sn-plugin-lib": "0.2.5",
+    "fflate": "0.8.2"
+  },
+  "devDependencies": {
+    "@react-native-community/cli": "18.0.0",
+    "@react-native-community/cli-platform-android": "18.0.0",
+    "@react-native/metro-config": "0.79.2",
+    "@react-native/babel-preset": "0.79.2",
+    "@babel/core": "^7.25.2"
+  }
+}

@@ -1,0 +1,6 @@
+[
+["fill",{"area":[100,250,600,850],"look":{"pattern":"line","percent":35,"spacing":1,"hand":true,"fade":false,"lineDir":3}}],
+["fill",{"area":[750,250,1250,850],"look":{"pattern":"cross","percent":35,"spacing":1,"hand":true,"fade":false,"lineDir":0}}],
+["fill",{"area":[100,1000,600,1600],"look":{"pattern":"line","percent":35,"spacing":1,"hand":false,"fade":true,"fadeMode":4,"lineDir":3}}],
+["fill",{"area":[750,1000,1250,1600],"look":{"pattern":"wave","percent":26,"spacing":0.65,"hand":false,"fade":true,"fadeMode":3,"lineDir":3}}]
+]

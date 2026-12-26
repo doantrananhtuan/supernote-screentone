@@ -1,0 +1,15 @@
+{
+  "name": "screentone-browser",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "check": "node panel.cjs 749 998 && node panel.cjs 998 749 1872 1404 && node panel.cjs 1024 1365 1920 2560"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "react-native-web": "0.22.0",
+    "playwright": "1.63.0"
+  }
+}
